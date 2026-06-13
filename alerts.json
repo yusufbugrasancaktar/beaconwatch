@@ -1,0 +1,376 @@
+{
+  "summary": {
+    "events": 812,
+    "unique_ips": 47,
+    "window": "Jun 10 08:21 - Jun 12 02:14",
+    "alerts": 10,
+    "by_severity": {
+      "Critical": 2,
+      "High": 4,
+      "Medium": 2,
+      "Low": 2
+    },
+    "breaches": 1
+  },
+  "alerts": [
+    {
+      "ip": "188.166.30.244",
+      "severity": "Critical",
+      "risk": 100,
+      "tags": [
+        "ATTACK_SUCCESS",
+        "BRUTE_FORCE"
+      ],
+      "reasons": [
+        "95 failed logins then a successful one - likely compromised account",
+        "95 failed logins, peak 27/min"
+      ],
+      "fails": 95,
+      "successes": 1,
+      "anomaly_score": 80.3
+    },
+    {
+      "ip": "45.137.22.91",
+      "severity": "Critical",
+      "risk": 100,
+      "tags": [
+        "BRUTE_FORCE"
+      ],
+      "reasons": [
+        "380 failed logins, peak 36/min"
+      ],
+      "fails": 380,
+      "successes": 0,
+      "anomaly_score": 96.8
+    },
+    {
+      "ip": "104.248.99.7",
+      "severity": "Medium",
+      "risk": 80,
+      "tags": [
+        "USER_ENUMERATION"
+      ],
+      "reasons": [
+        "probed 26 distinct invalid usernames"
+      ],
+      "fails": 26,
+      "successes": 0,
+      "anomaly_score": 100.0
+    },
+    {
+      "ip": "32 distinct IPs",
+      "severity": "High",
+      "risk": 80,
+      "tags": [
+        "CREDENTIAL_STUFFING"
+      ],
+      "reasons": [
+        "account 'admin' targeted by 32 different IPs (32 attempts) - distributed attack"
+      ],
+      "fails": 32,
+      "successes": 0,
+      "anomaly_score": 0.0
+    },
+    {
+      "ip": "29 distinct IPs",
+      "severity": "High",
+      "risk": 80,
+      "tags": [
+        "CREDENTIAL_STUFFING"
+      ],
+      "reasons": [
+        "account 'deploy' targeted by 29 different IPs (126 attempts) - distributed attack"
+      ],
+      "fails": 126,
+      "successes": 0,
+      "anomaly_score": 0.0
+    },
+    {
+      "ip": "33 distinct IPs",
+      "severity": "High",
+      "risk": 80,
+      "tags": [
+        "CREDENTIAL_STUFFING"
+      ],
+      "reasons": [
+        "account 'test' targeted by 33 different IPs (33 attempts) - distributed attack"
+      ],
+      "fails": 33,
+      "successes": 0,
+      "anomaly_score": 0.0
+    },
+    {
+      "ip": "32 distinct IPs",
+      "severity": "High",
+      "risk": 80,
+      "tags": [
+        "CREDENTIAL_STUFFING"
+      ],
+      "reasons": [
+        "account 'ubuntu' targeted by 32 different IPs (32 attempts) - distributed attack"
+      ],
+      "fails": 32,
+      "successes": 0,
+      "anomaly_score": 0.0
+    },
+    {
+      "ip": "202.61.7.130",
+      "severity": "Medium",
+      "risk": 74,
+      "tags": [
+        "OFF_HOURS_LOGIN"
+      ],
+      "reasons": [
+        "successful login from new IP during off-hours"
+      ],
+      "fails": 0,
+      "successes": 1,
+      "anomaly_score": 80.6
+    },
+    {
+      "ip": "10.0.1.22",
+      "severity": "Low",
+      "risk": 47,
+      "tags": [
+        "ANOMALY"
+      ],
+      "reasons": [
+        "statistical outlier (score 75/100)"
+      ],
+      "fails": 5,
+      "successes": 37,
+      "anomaly_score": 74.8
+    },
+    {
+      "ip": "10.0.1.14",
+      "severity": "Low",
+      "risk": 46,
+      "tags": [
+        "ANOMALY"
+      ],
+      "reasons": [
+        "statistical outlier (score 70/100)"
+      ],
+      "fails": 9,
+      "successes": 55,
+      "anomaly_score": 70.5
+    }
+  ],
+  "timeline": [
+    {
+      "t": "06-10 08:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-10 09:00",
+      "failed": 0,
+      "accepted": 2
+    },
+    {
+      "t": "06-10 10:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-10 11:00",
+      "failed": 1,
+      "accepted": 4
+    },
+    {
+      "t": "06-10 12:00",
+      "failed": 0,
+      "accepted": 3
+    },
+    {
+      "t": "06-10 13:00",
+      "failed": 0,
+      "accepted": 2
+    },
+    {
+      "t": "06-10 14:00",
+      "failed": 380,
+      "accepted": 5
+    },
+    {
+      "t": "06-10 15:00",
+      "failed": 0,
+      "accepted": 5
+    },
+    {
+      "t": "06-10 16:00",
+      "failed": 1,
+      "accepted": 4
+    },
+    {
+      "t": "06-10 17:00",
+      "failed": 0,
+      "accepted": 3
+    },
+    {
+      "t": "06-10 18:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-10 19:00",
+      "failed": 0,
+      "accepted": 2
+    },
+    {
+      "t": "06-10 20:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-10 21:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-10 22:00",
+      "failed": 121,
+      "accepted": 4
+    },
+    {
+      "t": "06-10 23:00",
+      "failed": 0,
+      "accepted": 4
+    },
+    {
+      "t": "06-11 00:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 01:00",
+      "failed": 0,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 02:00",
+      "failed": 1,
+      "accepted": 5
+    },
+    {
+      "t": "06-11 03:00",
+      "failed": 0,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 04:00",
+      "failed": 27,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 05:00",
+      "failed": 1,
+      "accepted": 4
+    },
+    {
+      "t": "06-11 06:00",
+      "failed": 1,
+      "accepted": 4
+    },
+    {
+      "t": "06-11 07:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 08:00",
+      "failed": 1,
+      "accepted": 1
+    },
+    {
+      "t": "06-11 09:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 10:00",
+      "failed": 1,
+      "accepted": 4
+    },
+    {
+      "t": "06-11 11:00",
+      "failed": 95,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 12:00",
+      "failed": 1,
+      "accepted": 5
+    },
+    {
+      "t": "06-11 13:00",
+      "failed": 0,
+      "accepted": 5
+    },
+    {
+      "t": "06-11 14:00",
+      "failed": 0,
+      "accepted": 5
+    },
+    {
+      "t": "06-11 15:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 16:00",
+      "failed": 0,
+      "accepted": 2
+    },
+    {
+      "t": "06-11 17:00",
+      "failed": 0,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 18:00",
+      "failed": 0,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 19:00",
+      "failed": 1,
+      "accepted": 3
+    },
+    {
+      "t": "06-11 20:00",
+      "failed": 0,
+      "accepted": 4
+    },
+    {
+      "t": "06-11 21:00",
+      "failed": 1,
+      "accepted": 4
+    },
+    {
+      "t": "06-11 22:00",
+      "failed": 0,
+      "accepted": 1
+    },
+    {
+      "t": "06-11 23:00",
+      "failed": 0,
+      "accepted": 3
+    },
+    {
+      "t": "06-12 00:00",
+      "failed": 0,
+      "accepted": 4
+    },
+    {
+      "t": "06-12 01:00",
+      "failed": 1,
+      "accepted": 4
+    },
+    {
+      "t": "06-12 02:00",
+      "failed": 1,
+      "accepted": 1
+    }
+  ]
+}
